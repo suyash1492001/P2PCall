@@ -1,0 +1,6 @@
+<resources>
+    <style name="AppTheme" parent="P2PBaseTheme">
+        <item name="android:windowSplashScreenBackground">@color/brand_sage</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_link</item>
+    </style>
+</resources>

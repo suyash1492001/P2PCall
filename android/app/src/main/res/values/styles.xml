@@ -1,0 +1,9 @@
+<resources>
+    <style name="P2PBaseTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <item name="android:windowBackground">@drawable/startup</item>
+        <item name="android:statusBarColor">@color/brand_sage</item>
+        <item name="android:colorAccent">@color/brand_sage</item>
+    </style>
+    <style name="AppTheme" parent="P2PBaseTheme" />
+</resources>
